@@ -1,0 +1,14 @@
+/home/leon/AOC2025_4/bin/Debug/net9.0/AOC2025_4
+/home/leon/AOC2025_4/bin/Debug/net9.0/AOC2025_4.deps.json
+/home/leon/AOC2025_4/bin/Debug/net9.0/AOC2025_4.runtimeconfig.json
+/home/leon/AOC2025_4/bin/Debug/net9.0/AOC2025_4.dll
+/home/leon/AOC2025_4/bin/Debug/net9.0/AOC2025_4.pdb
+/home/leon/AOC2025_4/obj/Debug/net9.0/AOC2025_4.GeneratedMSBuildEditorConfig.editorconfig
+/home/leon/AOC2025_4/obj/Debug/net9.0/AOC2025_4.AssemblyInfoInputs.cache
+/home/leon/AOC2025_4/obj/Debug/net9.0/AOC2025_4.AssemblyInfo.cs
+/home/leon/AOC2025_4/obj/Debug/net9.0/AOC2025_4.csproj.CoreCompileInputs.cache
+/home/leon/AOC2025_4/obj/Debug/net9.0/AOC2025_4.dll
+/home/leon/AOC2025_4/obj/Debug/net9.0/refint/AOC2025_4.dll
+/home/leon/AOC2025_4/obj/Debug/net9.0/AOC2025_4.pdb
+/home/leon/AOC2025_4/obj/Debug/net9.0/AOC2025_4.genruntimeconfig.cache
+/home/leon/AOC2025_4/obj/Debug/net9.0/ref/AOC2025_4.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "rQ3iUISG8MI=",
+  "success": true,
+  "projectFilePath": "/home/leon/AOC2025_4/AOC2025_4.csproj",
+  "expectedPackageFiles": [
+    "/home/leon/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.9/microsoft.aspnetcore.app.ref.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
